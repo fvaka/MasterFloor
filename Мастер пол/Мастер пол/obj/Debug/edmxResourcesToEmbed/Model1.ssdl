@@ -1,0 +1,249 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Хранилище dbMasterFloorUPModel" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="Заявки">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="id_партнера" Type="int" Nullable="false" />
+    <Property Name="id_сотрудника" Type="int" Nullable="false" />
+    <Property Name="дата_создания" Type="datetime" Nullable="false" />
+    <Property Name="статус" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="дата_предоплаты" Type="datetime" />
+    <Property Name="дата_полной_оплаты" Type="datetime" />
+    <Property Name="способ_доставки" Type="varchar" MaxLength="50" Nullable="false" />
+  </EntityType>
+  <EntityType Name="История_продаж_партнеров">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="id_заявки" Type="int" Nullable="false" />
+    <Property Name="статус_заявки" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="дата_изменения_статуса" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Материалы">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="тип" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="название" Type="varchar" MaxLength="100" Nullable="false" />
+    <Property Name="id_поставщика" Type="int" Nullable="false" />
+    <Property Name="количество_в_упаковке" Type="int" Nullable="false" />
+    <Property Name="единица_измерения" Type="varchar" MaxLength="20" Nullable="false" />
+    <Property Name="стоимость" Type="decimal" Precision="10" Scale="2" Nullable="false" />
+    <Property Name="остаток_на_складе" Type="int" Nullable="false" />
+    <Property Name="минимальное_количество" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Материалы_для_продукции">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="id_материала" Type="int" Nullable="false" />
+    <Property Name="id_продукции" Type="int" Nullable="false" />
+    <Property Name="количество" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Партнеры">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="тип_партнера" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="название" Type="varchar" MaxLength="100" Nullable="false" />
+    <Property Name="юр_адрес" Type="text" Nullable="false" />
+    <Property Name="ИНН" Type="varchar" MaxLength="12" Nullable="false" />
+    <Property Name="ФИО_директора" Type="varchar" MaxLength="100" Nullable="false" />
+    <Property Name="email" Type="varchar" MaxLength="100" Nullable="false" />
+    <Property Name="рейтинг" Type="decimal" Precision="3" Scale="1" />
+    <Property Name="телефон" Type="varchar" MaxLength="11" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Поставщики">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="тип_поставщика" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="название" Type="varchar" MaxLength="100" Nullable="false" />
+    <Property Name="ИНН" Type="varchar" MaxLength="12" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Продукция">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="артикул" Type="varchar" MaxLength="20" Nullable="false" />
+    <Property Name="тип" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="название" Type="varchar" MaxLength="100" Nullable="false" />
+    <Property Name="описание" Type="text" />
+    <Property Name="мин_цена_партнера" Type="decimal" Precision="10" Scale="2" Nullable="false" />
+    <Property Name="время_изготовления" Type="int" Nullable="false" />
+    <Property Name="себестоимость" Type="decimal" Precision="10" Scale="2" Nullable="false" />
+    <Property Name="номер_цеха" Type="int" Nullable="false" />
+    <Property Name="кол_во_рабочих" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Сотрудники">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ФИО" Type="varchar" MaxLength="100" Nullable="false" />
+    <Property Name="дата_рождения" Type="date" Nullable="false" />
+    <Property Name="паспортные_данные" Type="varchar" MaxLength="20" Nullable="false" />
+    <Property Name="банковские_реквизиты" Type="text" Nullable="false" />
+    <Property Name="наличие_семьи" Type="bit" Nullable="false" />
+    <Property Name="состояние_здоровья" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="роль" Type="varchar" MaxLength="50" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Элементы_заявок">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="id_заявки" Type="int" Nullable="false" />
+    <Property Name="id_продукции" Type="int" Nullable="false" />
+    <Property Name="количество" Type="int" Nullable="false" />
+    <Property Name="цена" Type="decimal" Precision="10" Scale="2" Nullable="false" />
+    <Property Name="дата_производства" Type="date" Nullable="false" />
+  </EntityType>
+  <Association Name="FK__Заявки__id_партн__4316F928">
+    <End Role="Партнеры" Type="Self.Партнеры" Multiplicity="1" />
+    <End Role="Заявки" Type="Self.Заявки" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Партнеры">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Заявки">
+        <PropertyRef Name="id_партнера" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Заявки__id_сотру__440B1D61">
+    <End Role="Сотрудники" Type="Self.Сотрудники" Multiplicity="1" />
+    <End Role="Заявки" Type="Self.Заявки" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Сотрудники">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Заявки">
+        <PropertyRef Name="id_сотрудника" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__История_п__id_за__5EBF139D">
+    <End Role="Заявки" Type="Self.Заявки" Multiplicity="1" />
+    <End Role="История_продаж_партнеров" Type="Self.История_продаж_партнеров" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Заявки">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="История_продаж_партнеров">
+        <PropertyRef Name="id_заявки" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Материалы__id_ма__5535A963">
+    <End Role="Материалы" Type="Self.Материалы" Multiplicity="1" />
+    <End Role="Материалы_для_продукции" Type="Self.Материалы_для_продукции" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Материалы">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Материалы_для_продукции">
+        <PropertyRef Name="id_материала" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Материалы__id_по__5165187F">
+    <End Role="Поставщики" Type="Self.Поставщики" Multiplicity="1" />
+    <End Role="Материалы" Type="Self.Материалы" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Поставщики">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Материалы">
+        <PropertyRef Name="id_поставщика" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Материалы__id_пр__5629CD9C">
+    <End Role="Продукция" Type="Self.Продукция" Multiplicity="1" />
+    <End Role="Материалы_для_продукции" Type="Self.Материалы_для_продукции" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Продукция">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Материалы_для_продукции">
+        <PropertyRef Name="id_продукции" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Элементы___id_за__5AEE82B9">
+    <End Role="Заявки" Type="Self.Заявки" Multiplicity="1" />
+    <End Role="Элементы_заявок" Type="Self.Элементы_заявок" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Заявки">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Элементы_заявок">
+        <PropertyRef Name="id_заявки" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Элементы___id_пр__5BE2A6F2">
+    <End Role="Продукция" Type="Self.Продукция" Multiplicity="1" />
+    <End Role="Элементы_заявок" Type="Self.Элементы_заявок" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Продукция">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Элементы_заявок">
+        <PropertyRef Name="id_продукции" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="Хранилище dbMasterFloorUPModelContainer">
+    <EntitySet Name="Заявки" EntityType="Self.Заявки" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="История_продаж_партнеров" EntityType="Self.История_продаж_партнеров" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Материалы" EntityType="Self.Материалы" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Материалы_для_продукции" EntityType="Self.Материалы_для_продукции" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Партнеры" EntityType="Self.Партнеры" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Поставщики" EntityType="Self.Поставщики" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Продукция" EntityType="Self.Продукция" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Сотрудники" EntityType="Self.Сотрудники" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Элементы_заявок" EntityType="Self.Элементы_заявок" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK__Заявки__id_партн__4316F928" Association="Self.FK__Заявки__id_партн__4316F928">
+      <End Role="Партнеры" EntitySet="Партнеры" />
+      <End Role="Заявки" EntitySet="Заявки" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Заявки__id_сотру__440B1D61" Association="Self.FK__Заявки__id_сотру__440B1D61">
+      <End Role="Сотрудники" EntitySet="Сотрудники" />
+      <End Role="Заявки" EntitySet="Заявки" />
+    </AssociationSet>
+    <AssociationSet Name="FK__История_п__id_за__5EBF139D" Association="Self.FK__История_п__id_за__5EBF139D">
+      <End Role="Заявки" EntitySet="Заявки" />
+      <End Role="История_продаж_партнеров" EntitySet="История_продаж_партнеров" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Материалы__id_ма__5535A963" Association="Self.FK__Материалы__id_ма__5535A963">
+      <End Role="Материалы" EntitySet="Материалы" />
+      <End Role="Материалы_для_продукции" EntitySet="Материалы_для_продукции" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Материалы__id_по__5165187F" Association="Self.FK__Материалы__id_по__5165187F">
+      <End Role="Поставщики" EntitySet="Поставщики" />
+      <End Role="Материалы" EntitySet="Материалы" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Материалы__id_пр__5629CD9C" Association="Self.FK__Материалы__id_пр__5629CD9C">
+      <End Role="Продукция" EntitySet="Продукция" />
+      <End Role="Материалы_для_продукции" EntitySet="Материалы_для_продукции" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Элементы___id_за__5AEE82B9" Association="Self.FK__Элементы___id_за__5AEE82B9">
+      <End Role="Заявки" EntitySet="Заявки" />
+      <End Role="Элементы_заявок" EntitySet="Элементы_заявок" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Элементы___id_пр__5BE2A6F2" Association="Self.FK__Элементы___id_пр__5BE2A6F2">
+      <End Role="Продукция" EntitySet="Продукция" />
+      <End Role="Элементы_заявок" EntitySet="Элементы_заявок" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="Хранилище dbMasterFloorUPModelContainer" CdmEntityContainer="dbMasterFloorUPEntities3">
+    <EntitySetMapping Name="Заявки">
+      <EntityTypeMapping TypeName="dbMasterFloorUPModel.Заявки">
+        <MappingFragment StoreEntitySet="Заявки">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="id_партнера" ColumnName="id_партнера" />
+          <ScalarProperty Name="id_сотрудника" ColumnName="id_сотрудника" />
+          <ScalarProperty Name="дата_создания" ColumnName="дата_создания" />
+          <ScalarProperty Name="статус" ColumnName="статус" />
+          <ScalarProperty Name="дата_предоплаты" ColumnName="дата_предоплаты" />
+          <ScalarProperty Name="дата_полной_оплаты" ColumnName="дата_полной_оплаты" />
+          <ScalarProperty Name="способ_доставки" ColumnName="способ_доставки" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="История_продаж_партнеров">
+      <EntityTypeMapping TypeName="dbMasterFloorUPModel.История_продаж_партнеров">
+        <MappingFragment StoreEntitySet="История_продаж_партнеров">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="id_заявки" ColumnName="id_заявки" />
+          <ScalarProperty Name="статус_заявки" ColumnName="статус_заявки" />
+          <ScalarProperty Name="дата_изменения_статуса" ColumnName="дата_изменения_статуса" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Материалы">
+      <EntityTypeMapping TypeName="dbMasterFloorUPModel.Материалы">
+        <MappingFragment StoreEntitySet="Материалы">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="тип" ColumnName="тип" />
+          <ScalarProperty Name="название" ColumnName="название" />
+          <ScalarProperty Name="id_поставщика" ColumnName="id_поставщика" />
+          <ScalarProperty Name="количество_в_упаковке" ColumnName="количество_в_упаковке" />
+          <ScalarProperty Name="единица_измерения" ColumnName="единица_измерения" />
+          <ScalarProperty Name="стоимость" ColumnName="стоимость" />
+          <ScalarProperty Name="остаток_на_складе" ColumnName="остаток_на_складе" />
+          <ScalarProperty Name="минимальное_количество" ColumnName="минимальное_количество" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Материалы_для_продукции">
+      <EntityTypeMapping TypeName="dbMasterFloorUPModel.Материалы_для_продукции">
+        <MappingFragment StoreEntitySet="Материалы_для_продукции">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="id_материала" ColumnName="id_материала" />
+          <ScalarProperty Name="id_продукции" ColumnName="id_продукции" />
+          <ScalarProperty Name="количество" ColumnName="количество" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Партнеры">
+      <EntityTypeMapping TypeName="dbMasterFloorUPModel.Партнеры">
+        <MappingFragment StoreEntitySet="Партнеры">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="тип_партнера" ColumnName="тип_партнера" />
+          <ScalarProperty Name="название" ColumnName="название" />
+          <ScalarProperty Name="юр_адрес" ColumnName="юр_адрес" />
+          <ScalarProperty Name="ИНН" ColumnName="ИНН" />
+          <ScalarProperty Name="ФИО_директора" ColumnName="ФИО_директора" />
+          <ScalarProperty Name="email" ColumnName="email" />
+          <ScalarProperty Name="рейтинг" ColumnName="рейтинг" />
+          <ScalarProperty Name="телефон" ColumnName="телефон" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Поставщики">
+      <EntityTypeMapping TypeName="dbMasterFloorUPModel.Поставщики">
+        <MappingFragment StoreEntitySet="Поставщики">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="тип_поставщика" ColumnName="тип_поставщика" />
+          <ScalarProperty Name="название" ColumnName="название" />
+          <ScalarProperty Name="ИНН" ColumnName="ИНН" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Продукция">
+      <EntityTypeMapping TypeName="dbMasterFloorUPModel.Продукция">
+        <MappingFragment StoreEntitySet="Продукция">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="артикул" ColumnName="артикул" />
+          <ScalarProperty Name="тип" ColumnName="тип" />
+          <ScalarProperty Name="название" ColumnName="название" />
+          <ScalarProperty Name="описание" ColumnName="описание" />
+          <ScalarProperty Name="мин_цена_партнера" ColumnName="мин_цена_партнера" />
+          <ScalarProperty Name="время_изготовления" ColumnName="время_изготовления" />
+          <ScalarProperty Name="себестоимость" ColumnName="себестоимость" />
+          <ScalarProperty Name="номер_цеха" ColumnName="номер_цеха" />
+          <ScalarProperty Name="кол_во_рабочих" ColumnName="кол_во_рабочих" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Сотрудники">
+      <EntityTypeMapping TypeName="dbMasterFloorUPModel.Сотрудники">
+        <MappingFragment StoreEntitySet="Сотрудники">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="ФИО" ColumnName="ФИО" />
+          <ScalarProperty Name="дата_рождения" ColumnName="дата_рождения" />
+          <ScalarProperty Name="паспортные_данные" ColumnName="паспортные_данные" />
+          <ScalarProperty Name="банковские_реквизиты" ColumnName="банковские_реквизиты" />
+          <ScalarProperty Name="наличие_семьи" ColumnName="наличие_семьи" />
+          <ScalarProperty Name="состояние_здоровья" ColumnName="состояние_здоровья" />
+          <ScalarProperty Name="роль" ColumnName="роль" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Элементы_заявок">
+      <EntityTypeMapping TypeName="dbMasterFloorUPModel.Элементы_заявок">
+        <MappingFragment StoreEntitySet="Элементы_заявок">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="id_заявки" ColumnName="id_заявки" />
+          <ScalarProperty Name="id_продукции" ColumnName="id_продукции" />
+          <ScalarProperty Name="количество" ColumnName="количество" />
+          <ScalarProperty Name="цена" ColumnName="цена" />
+          <ScalarProperty Name="дата_производства" ColumnName="дата_производства" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

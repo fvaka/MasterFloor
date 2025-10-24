@@ -1,0 +1,308 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\login.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|solutionrelative:\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\login.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|solutionrelative:\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|c:\\users\\d1387\\source\\repos\\projectup\\\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\partnercontrol.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|solutionrelative:\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\partnercontrol.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\partnercontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|solutionrelative:\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\partnercontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|solutionrelative:\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\history.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|solutionrelative:\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\history.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\history.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|solutionrelative:\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\history.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\editpartner.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|solutionrelative:\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\editpartner.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\editpartner.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|solutionrelative:\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\editpartner.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\addpartner.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|solutionrelative:\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\addpartner.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\addpartner.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|solutionrelative:\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\addpartner.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|solutionrelative:\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|solutionrelative:\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|solutionrelative:\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043F\u0430\u0440\u0442\u043D\u0435\u0440\u044B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|solutionrelative:\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043F\u0430\u0440\u0442\u043D\u0435\u0440\u044B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\obj\\Debug\\MainWindow.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\obj\\Debug\\MainWindow.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|solutionrelative:\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{268CCCE8-C084-4AF9-9C99-C65AFB1C3FAB}|\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B.csproj|solutionrelative:\u043C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\App.xaml",
+              "RelativeDocumentMoniker": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\App.xaml",
+              "ToolTip": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\App.xaml",
+              "RelativeToolTip": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-22T10:04:05.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainWindow.g.i.cs",
+              "DocumentMoniker": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\obj\\Debug\\MainWindow.g.i.cs",
+              "RelativeDocumentMoniker": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\obj\\Debug\\MainWindow.g.i.cs",
+              "ToolTip": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\obj\\Debug\\MainWindow.g.i.cs",
+              "RelativeToolTip": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\obj\\Debug\\MainWindow.g.i.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAwwDwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T10:03:47.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\Login.xaml.cs",
+              "RelativeDocumentMoniker": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\Login.xaml.cs",
+              "ToolTip": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\Login.xaml.cs*",
+              "RelativeToolTip": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\Login.xaml.cs*",
+              "ViewState": "AgIAABwAAAAAAAAAAAAcwCoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T09:42:58.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\MainWindow.xaml.cs",
+              "RelativeToolTip": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAcwHIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T09:42:22.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "history.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\history.xaml.cs",
+              "RelativeDocumentMoniker": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\history.xaml.cs",
+              "ToolTip": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\history.xaml.cs",
+              "RelativeToolTip": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\history.xaml.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAcwHYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T08:26:14.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "history.xaml",
+              "DocumentMoniker": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\history.xaml",
+              "RelativeDocumentMoniker": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\history.xaml",
+              "ToolTip": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\history.xaml",
+              "RelativeToolTip": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\history.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-22T08:23:59.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "\u041F\u0430\u0440\u0442\u043D\u0435\u0440\u044B.cs",
+              "DocumentMoniker": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041F\u0430\u0440\u0442\u043D\u0435\u0440\u044B.cs",
+              "RelativeDocumentMoniker": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041F\u0430\u0440\u0442\u043D\u0435\u0440\u044B.cs",
+              "ToolTip": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041F\u0430\u0440\u0442\u043D\u0435\u0440\u044B.cs",
+              "RelativeToolTip": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041F\u0430\u0440\u0442\u043D\u0435\u0440\u044B.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T07:29:20.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.xaml",
+              "DocumentMoniker": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\Login.xaml",
+              "RelativeDocumentMoniker": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\Login.xaml",
+              "ToolTip": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\Login.xaml",
+              "RelativeToolTip": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\Login.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-22T07:23:16.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "editPartner.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\editPartner.xaml.cs",
+              "RelativeDocumentMoniker": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\editPartner.xaml.cs",
+              "ToolTip": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\editPartner.xaml.cs",
+              "RelativeToolTip": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\editPartner.xaml.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAcwJQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T21:44:05.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PartnerControl.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\PartnerControl.xaml.cs",
+              "RelativeDocumentMoniker": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\PartnerControl.xaml.cs",
+              "ToolTip": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\PartnerControl.xaml.cs",
+              "RelativeToolTip": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\PartnerControl.xaml.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAiwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T21:42:33.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "editPartner.xaml",
+              "DocumentMoniker": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\editPartner.xaml",
+              "RelativeDocumentMoniker": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\editPartner.xaml",
+              "ToolTip": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\editPartner.xaml",
+              "RelativeToolTip": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\editPartner.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T21:37:56.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "addPartner.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\addPartner.xaml.cs",
+              "RelativeDocumentMoniker": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\addPartner.xaml.cs",
+              "ToolTip": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\addPartner.xaml.cs",
+              "RelativeToolTip": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\addPartner.xaml.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAcwIgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T21:18:07.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\App.config",
+              "RelativeDocumentMoniker": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\App.config",
+              "ToolTip": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\App.config",
+              "RelativeToolTip": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-21T20:58:03.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PartnerControl.xaml",
+              "DocumentMoniker": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\PartnerControl.xaml",
+              "RelativeDocumentMoniker": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\PartnerControl.xaml",
+              "ToolTip": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\PartnerControl.xaml",
+              "RelativeToolTip": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\PartnerControl.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T20:57:47.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\AppDBContext.cs",
+              "ToolTip": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\AppDBContext.cs",
+              "RelativeToolTip": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\AppDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:56:02.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\Model1.edmx",
+              "RelativeDocumentMoniker": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\Model1.edmx",
+              "ToolTip": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-10-21T20:55:16.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "addPartner.xaml",
+              "DocumentMoniker": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\addPartner.xaml",
+              "RelativeDocumentMoniker": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\addPartner.xaml",
+              "ToolTip": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\addPartner.xaml",
+              "RelativeToolTip": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\addPartner.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T20:36:14.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\d1387\\source\\repos\\projectUP\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\MainWindow.xaml",
+              "RelativeToolTip": "\u041C\u0430\u0441\u0442\u0435\u0440 \u043F\u043E\u043B\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T20:28:14.334Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="dbMasterFloorUPModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="Заявки">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="id_партнера" Type="Int32" Nullable="false" />
+    <Property Name="id_сотрудника" Type="Int32" Nullable="false" />
+    <Property Name="дата_создания" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="статус" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="дата_предоплаты" Type="DateTime" Precision="3" />
+    <Property Name="дата_полной_оплаты" Type="DateTime" Precision="3" />
+    <Property Name="способ_доставки" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+    <NavigationProperty Name="Партнеры" Relationship="Self.FK__Заявки__id_партн__4316F928" FromRole="Заявки" ToRole="Партнеры" />
+    <NavigationProperty Name="Сотрудники" Relationship="Self.FK__Заявки__id_сотру__440B1D61" FromRole="Заявки" ToRole="Сотрудники" />
+    <NavigationProperty Name="История_продаж_партнеров" Relationship="Self.FK__История_п__id_за__5EBF139D" FromRole="Заявки" ToRole="История_продаж_партнеров" />
+    <NavigationProperty Name="Элементы_заявок" Relationship="Self.FK__Элементы___id_за__5AEE82B9" FromRole="Заявки" ToRole="Элементы_заявок" />
+  </EntityType>
+  <EntityType Name="История_продаж_партнеров">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="id_заявки" Type="Int32" Nullable="false" />
+    <Property Name="статус_заявки" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="дата_изменения_статуса" Type="DateTime" Nullable="false" Precision="3" />
+    <NavigationProperty Name="Заявки" Relationship="Self.FK__История_п__id_за__5EBF139D" FromRole="История_продаж_партнеров" ToRole="Заявки" />
+  </EntityType>
+  <EntityType Name="Материалы">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="тип" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="название" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="id_поставщика" Type="Int32" Nullable="false" />
+    <Property Name="количество_в_упаковке" Type="Int32" Nullable="false" />
+    <Property Name="единица_измерения" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="стоимость" Type="Decimal" Precision="10" Scale="2" Nullable="false" />
+    <Property Name="остаток_на_складе" Type="Int32" Nullable="false" />
+    <Property Name="минимальное_количество" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Материалы_для_продукции" Relationship="Self.FK__Материалы__id_ма__5535A963" FromRole="Материалы" ToRole="Материалы_для_продукции" />
+    <NavigationProperty Name="Поставщики" Relationship="Self.FK__Материалы__id_по__5165187F" FromRole="Материалы" ToRole="Поставщики" />
+  </EntityType>
+  <EntityType Name="Материалы_для_продукции">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="id_материала" Type="Int32" Nullable="false" />
+    <Property Name="id_продукции" Type="Int32" Nullable="false" />
+    <Property Name="количество" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Материалы" Relationship="Self.FK__Материалы__id_ма__5535A963" FromRole="Материалы_для_продукции" ToRole="Материалы" />
+    <NavigationProperty Name="Продукция" Relationship="Self.FK__Материалы__id_пр__5629CD9C" FromRole="Материалы_для_продукции" ToRole="Продукция" />
+  </EntityType>
+  <EntityType Name="Партнеры">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="тип_партнера" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="название" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="юр_адрес" Type="String" MaxLength="Max" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="ИНН" Type="String" MaxLength="12" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="ФИО_директора" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="email" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="рейтинг" Type="Decimal" Precision="3" Scale="1" />
+    <Property Name="телефон" Type="String" MaxLength="11" FixedLength="false" Unicode="false" Nullable="false" />
+    <NavigationProperty Name="Заявки" Relationship="Self.FK__Заявки__id_партн__4316F928" FromRole="Партнеры" ToRole="Заявки" />
+  </EntityType>
+  <EntityType Name="Поставщики">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="тип_поставщика" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="название" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="ИНН" Type="String" MaxLength="12" FixedLength="false" Unicode="false" Nullable="false" />
+    <NavigationProperty Name="Материалы" Relationship="Self.FK__Материалы__id_по__5165187F" FromRole="Поставщики" ToRole="Материалы" />
+  </EntityType>
+  <EntityType Name="Продукция">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="артикул" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="тип" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="название" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="описание" Type="String" MaxLength="Max" FixedLength="false" Unicode="false" />
+    <Property Name="мин_цена_партнера" Type="Decimal" Precision="10" Scale="2" Nullable="false" />
+    <Property Name="время_изготовления" Type="Int32" Nullable="false" />
+    <Property Name="себестоимость" Type="Decimal" Precision="10" Scale="2" Nullable="false" />
+    <Property Name="номер_цеха" Type="Int32" Nullable="false" />
+    <Property Name="кол_во_рабочих" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Материалы_для_продукции" Relationship="Self.FK__Материалы__id_пр__5629CD9C" FromRole="Продукция" ToRole="Материалы_для_продукции" />
+    <NavigationProperty Name="Элементы_заявок" Relationship="Self.FK__Элементы___id_пр__5BE2A6F2" FromRole="Продукция" ToRole="Элементы_заявок" />
+  </EntityType>
+  <EntityType Name="Сотрудники">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ФИО" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="дата_рождения" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="паспортные_данные" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="банковские_реквизиты" Type="String" MaxLength="Max" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="наличие_семьи" Type="Boolean" Nullable="false" />
+    <Property Name="состояние_здоровья" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="роль" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+    <NavigationProperty Name="Заявки" Relationship="Self.FK__Заявки__id_сотру__440B1D61" FromRole="Сотрудники" ToRole="Заявки" />
+  </EntityType>
+  <EntityType Name="Элементы_заявок">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="id_заявки" Type="Int32" Nullable="false" />
+    <Property Name="id_продукции" Type="Int32" Nullable="false" />
+    <Property Name="количество" Type="Int32" Nullable="false" />
+    <Property Name="цена" Type="Decimal" Precision="10" Scale="2" Nullable="false" />
+    <Property Name="дата_производства" Type="DateTime" Nullable="false" Precision="0" />
+    <NavigationProperty Name="Заявки" Relationship="Self.FK__Элементы___id_за__5AEE82B9" FromRole="Элементы_заявок" ToRole="Заявки" />
+    <NavigationProperty Name="Продукция" Relationship="Self.FK__Элементы___id_пр__5BE2A6F2" FromRole="Элементы_заявок" ToRole="Продукция" />
+  </EntityType>
+  <Association Name="FK__Заявки__id_партн__4316F928">
+    <End Role="Партнеры" Type="Self.Партнеры" Multiplicity="1" />
+    <End Role="Заявки" Type="Self.Заявки" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Партнеры">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Заявки">
+        <PropertyRef Name="id_партнера" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Заявки__id_сотру__440B1D61">
+    <End Role="Сотрудники" Type="Self.Сотрудники" Multiplicity="1" />
+    <End Role="Заявки" Type="Self.Заявки" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Сотрудники">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Заявки">
+        <PropertyRef Name="id_сотрудника" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__История_п__id_за__5EBF139D">
+    <End Role="Заявки" Type="Self.Заявки" Multiplicity="1" />
+    <End Role="История_продаж_партнеров" Type="Self.История_продаж_партнеров" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Заявки">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="История_продаж_партнеров">
+        <PropertyRef Name="id_заявки" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Элементы___id_за__5AEE82B9">
+    <End Role="Заявки" Type="Self.Заявки" Multiplicity="1" />
+    <End Role="Элементы_заявок" Type="Self.Элементы_заявок" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Заявки">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Элементы_заявок">
+        <PropertyRef Name="id_заявки" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Материалы__id_ма__5535A963">
+    <End Role="Материалы" Type="Self.Материалы" Multiplicity="1" />
+    <End Role="Материалы_для_продукции" Type="Self.Материалы_для_продукции" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Материалы">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Материалы_для_продукции">
+        <PropertyRef Name="id_материала" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Материалы__id_по__5165187F">
+    <End Role="Поставщики" Type="Self.Поставщики" Multiplicity="1" />
+    <End Role="Материалы" Type="Self.Материалы" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Поставщики">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Материалы">
+        <PropertyRef Name="id_поставщика" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Материалы__id_пр__5629CD9C">
+    <End Role="Продукция" Type="Self.Продукция" Multiplicity="1" />
+    <End Role="Материалы_для_продукции" Type="Self.Материалы_для_продукции" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Продукция">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Материалы_для_продукции">
+        <PropertyRef Name="id_продукции" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Элементы___id_пр__5BE2A6F2">
+    <End Role="Продукция" Type="Self.Продукция" Multiplicity="1" />
+    <End Role="Элементы_заявок" Type="Self.Элементы_заявок" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Продукция">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Элементы_заявок">
+        <PropertyRef Name="id_продукции" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="dbMasterFloorUPEntities3" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Заявки" EntityType="Self.Заявки" />
+    <EntitySet Name="История_продаж_партнеров" EntityType="Self.История_продаж_партнеров" />
+    <EntitySet Name="Материалы" EntityType="Self.Материалы" />
+    <EntitySet Name="Материалы_для_продукции" EntityType="Self.Материалы_для_продукции" />
+    <EntitySet Name="Партнеры" EntityType="Self.Партнеры" />
+    <EntitySet Name="Поставщики" EntityType="Self.Поставщики" />
+    <EntitySet Name="Продукция" EntityType="Self.Продукция" />
+    <EntitySet Name="Сотрудники" EntityType="Self.Сотрудники" />
+    <EntitySet Name="Элементы_заявок" EntityType="Self.Элементы_заявок" />
+    <AssociationSet Name="FK__Заявки__id_партн__4316F928" Association="Self.FK__Заявки__id_партн__4316F928">
+      <End Role="Партнеры" EntitySet="Партнеры" />
+      <End Role="Заявки" EntitySet="Заявки" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Заявки__id_сотру__440B1D61" Association="Self.FK__Заявки__id_сотру__440B1D61">
+      <End Role="Сотрудники" EntitySet="Сотрудники" />
+      <End Role="Заявки" EntitySet="Заявки" />
+    </AssociationSet>
+    <AssociationSet Name="FK__История_п__id_за__5EBF139D" Association="Self.FK__История_п__id_за__5EBF139D">
+      <End Role="Заявки" EntitySet="Заявки" />
+      <End Role="История_продаж_партнеров" EntitySet="История_продаж_партнеров" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Элементы___id_за__5AEE82B9" Association="Self.FK__Элементы___id_за__5AEE82B9">
+      <End Role="Заявки" EntitySet="Заявки" />
+      <End Role="Элементы_заявок" EntitySet="Элементы_заявок" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Материалы__id_ма__5535A963" Association="Self.FK__Материалы__id_ма__5535A963">
+      <End Role="Материалы" EntitySet="Материалы" />
+      <End Role="Материалы_для_продукции" EntitySet="Материалы_для_продукции" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Материалы__id_по__5165187F" Association="Self.FK__Материалы__id_по__5165187F">
+      <End Role="Поставщики" EntitySet="Поставщики" />
+      <End Role="Материалы" EntitySet="Материалы" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Материалы__id_пр__5629CD9C" Association="Self.FK__Материалы__id_пр__5629CD9C">
+      <End Role="Продукция" EntitySet="Продукция" />
+      <End Role="Материалы_для_продукции" EntitySet="Материалы_для_продукции" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Элементы___id_пр__5BE2A6F2" Association="Self.FK__Элементы___id_пр__5BE2A6F2">
+      <End Role="Продукция" EntitySet="Продукция" />
+      <End Role="Элементы_заявок" EntitySet="Элементы_заявок" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>
